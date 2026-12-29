@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex,nofollow">
+<title>枝日花室 Petal Post｜虛構品牌示範</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="wrap">
+ <a href="#atelier">花束設計</a><a href="#journal">花材手記</a>
+ <a class="wordmark" href="#top" aria-label="枝日花室 Petal Post 回到頁首"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(0 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(51.42857142857143 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(102.85714285714286 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(154.28571428571428 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(205.71428571428572 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(257.14285714285717 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(308.57142857142856 32 32)"/><circle cx="32" cy="32" r="8"/></svg><span>Petal Post<small>枝 日 花 室</small></span></a>
+ <a href="#care">養花小事</a><span class="stamp">示範作品／虛構品牌</span>
+</header>
+<main id="main" tabindex="-1">
+<section id="atelier" class="wrap">
+  <div class="letter">
+    <p class="eyebrow">THE BOUQUET LETTER</p>
+    <h1>想說的話，<br>讓花替你說<i>。</i></h1>
+    <p class="lead">挑一束花，繫上緞帶，再寫一張小卡。<br>給在意的人，也給今天的自己。</p>
+  </div>
+  <figure class="portrait">
+    <div class="arch">
+      <div class="bunch"><img id="flowers" src="assets/bouquet-0.webp" alt="玫紅、淡粉和奶油色的混合花束"><img class="knot" src="assets/bow.svg" alt=""></div>
+      <div class="seal" aria-hidden="true">Petal<br><i>Post</i><small>✳</small></div>
+    </div>
+    <figcaption><span>FIG. <b>01</b></span><span id="poem">玫紅・棉花糖粉・象牙白</span></figcaption>
+  </figure>
+  <div class="picker">
+    <div class="line"><p id="paletteTitle">挑選花束色系</p><span id="name" aria-live="polite">莓果情書</span></div>
+    <div class="choices" role="group" aria-labelledby="paletteTitle">
+      <button aria-pressed="true"><i></i>莓果情書</button>
+      <button aria-pressed="false"><i></i>霧藍小夜曲</button>
+      <button aria-pressed="false"><i></i>杏桃晴日</button>
+    </div>
+    <a class="cta" href="#message">搭配緞帶與小卡 <span>↘</span></a>
+  </div>
+</section>
+<section id="message">
+ <div class="wrap desk">
+   <div class="stationery">
+    <div class="postcard">
+      <div class="post-top"><span>Petal Post</span><img id="sealFlower" src="assets/bloom-0.webp" alt=""></div>
+      <p class="card-text" aria-live="polite">等你選一句話，<br>寫進這張卡片。</p>
+      <div class="sign"><span id="cardChoice">莓果情書</span><span>枝日花室</span></div>
+    </div>
+    <div class="sample"><img id="mini" alt="" src="assets/bouquet-0.webp"><img class="knot" alt="" src="assets/bow.svg"></div>
+   </div>
+   <form id="order" method="dialog" autocomplete="off">
+    <p class="eyebrow">FINISHING TOUCHES</p>
+    <h2>最後一筆心意</h2>
+    <div class="chosen"><span id="selected">莓果情書</span><a href="#atelier">重選花束 ↑</a></div>
+    <fieldset><legend>緞帶顏色</legend>
+     <label><input type="radio" name="bow" value="酒紅" checked>酒紅</label>
+     <label><input type="radio" name="bow" value="松綠">松綠</label>
+     <label><input type="radio" name="bow" value="藕紫">藕紫</label>
+    </fieldset>
+    <label for="words">小卡文字（必選）</label>
+    <select id="words" required>
+     <option value="">請挑一句祝福</option>
+     <option>平凡的一天，也值得一束花。</option>
+     <option>謝謝你，一直都在。</option>
+     <option>生日快樂，願你日日有光。</option>
+     <option>慢慢走，我們一起開花。</option>
+    </select>
+    <p class="safety">僅供示範，資料不送出、不成交、不扣款。</p>
+    <button type="submit" aria-haspopup="dialog" class="cta">預覽花禮 <span>→</span></button>
+    <button type="button" id="restartDesign">重新搭配</button>
+   </form>
+ </div>
+</section>
+<section class="wrap" id="journal">
+ <p class="eyebrow">BOTANICAL NOTES</p><h2>花材手記</h2>
+ <div class="notes">
+ <article><img src="assets/bloom-0.webp" alt="庭園玫瑰花朵插畫"><h3>庭園玫瑰</h3><p>花瓣一層層向內摺，像把沒說完的話留在信裡。</p><button type="button" data-bloom="0">選用莓果情書 ↗</button></article><article><img src="assets/bloom-1.webp" alt="洋桔梗花朵插畫"><h3>洋桔梗</h3><p>霧紫花緣有一點波浪，襯著淺藍，像天色剛暗下來。</p><button type="button" data-bloom="1">選用霧藍小夜曲 ↗</button></article><article><img src="assets/bloom-2.webp" alt="冰島罌粟花朵插畫"><h3>冰島罌粟</h3><p>薄薄的杏橙花瓣透著光，留一點空隙，更顯輕盈。</p><button type="button" data-bloom="2">選用杏桃晴日 ↗</button></article>
+ </div>
+</section>
+<section id="care" class="wrap">
+ <div><p class="eyebrow">AFTER THE LETTER</p><h2>養花小事</h2></div>
+ <div>
+ <details><summary>花束拆開後，第一步做什麼？</summary><p>先讓花瓶乾淨、裝入清水。取下包裝，斜剪一小段花腳，去掉水面下的葉子，再把花放進瓶中。</p></details>
+ <details><summary>哪裡適合放花？</summary><p>選一個通風、明亮的角落，避開直曬的窗邊和冷氣出風口。每天換水時，也可以重新調整花材的位置。</p></details>
+ <details><summary>可以在這裡訂花或安排寄送嗎？</summary><p>這是虛構花室的配花示範。圖案為原創插畫，不代表實際商品或庫存。小卡只在本頁預覽，沒有訂單或配送。</p></details>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><a class="wordmark" href="#top" aria-label="枝日花室 Petal Post 回到頁首"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(0 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(51.42857142857143 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(102.85714285714286 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(154.28571428571428 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(205.71428571428572 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(257.14285714285717 32 32)"/><ellipse cx="32" cy="18" rx="10" ry="16" transform="rotate(308.57142857142856 32 32)"/><circle cx="32" cy="32" r="8"/></svg><span>Petal Post<small>枝 日 花 室</small></span></a><p>示範作品・品牌與案例皆為虛構。無真實客戶、評論、價格或地址。</p><a href="#top">回頁首 ↑</a></div></footer>
+
+<dialog id="review" aria-labelledby="previewTitle" aria-describedby="previewNote">
+  <button type="button" aria-label="關閉預覽" class="exit">×</button>
+  <h2 id="previewTitle">花禮預覽</h2>
+  <p id="previewNote" class="safety">虛構示範，僅供核對。資料不會送出，不成交、不扣款，也不會安排配送。</p>
+  <dl></dl>
+  <button type="button" class="cta edit">返回修改</button>
+  <button type="button" class="finish">結束並清空</button>
+</dialog>
+</body>
+</html>
